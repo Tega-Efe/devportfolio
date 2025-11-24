@@ -1,0 +1,49 @@
+.projects-section {
+  @apply theme-base section-container bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark;
+}
+
+.project-card {
+  @apply theme-base card p-6 shadow-lg relative;
+
+  &:hover {
+    @apply shadow-xl transform scale-105;
+  }
+}
+
+.project-count {
+  @apply absolute mb-4 top-2 right-2 text-sm font-semibold text-gray-600 dark:text-gray-300;
+}
+
+.project-content {
+  @apply flex items-center justify-between;
+}
+
+.project-details {
+  @apply mx-4 text-center;
+}
+
+.project-image {
+  @apply rounded-lg w-full max-w-sm mx-auto;
+}
+
+.project-title {
+  @apply text-xl font-bold mt-4;
+}
+
+.project-description {
+  @apply mt-2 font-semibold;
+}
+
+.project-links {
+  a {
+    @apply text-primary-light font-body-bold rounded-full px-4 py-2;
+
+    &:hover {
+      @apply text-accent-default;
+    }
+  }
+}
+
+.nav-button {
+  @apply primary-button rounded-full p-2;
+}

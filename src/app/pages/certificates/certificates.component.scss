@@ -1,0 +1,47 @@
+.certificates-section {
+  @apply theme-base section-container bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark;
+}
+
+.cert-category {
+  @apply mb-16 animate-fade-in-up;
+}
+
+.cert-card {
+  @apply theme-base card p-6 shadow-lg relative;
+
+  &:hover {
+    @apply shadow-xl transform scale-105;
+  }
+}
+
+.cert-count {
+  @apply absolute top-1 right-2 text-sm font-semibold text-gray-600 dark:text-gray-300;
+}
+
+.cert-content {
+  @apply flex items-center justify-between;
+}
+
+.nav-button {
+  @apply primary-button rounded-full p-2;
+}
+
+.cert-details {
+  @apply mx-4 text-center transition-transform duration-300 ease-in-out transform animate-scale-in;
+}
+
+.cert-image {
+  @apply rounded-lg w-full max-w-sm mx-auto;
+}
+
+.cert-title {
+  @apply text-xl font-bold mt-4;
+}
+
+.cert-description {
+  @apply mt-2 font-semibold;
+}
+
+.cert-link {
+  @apply text-primary-light hover:text-primary-hover transition-colors;
+}
